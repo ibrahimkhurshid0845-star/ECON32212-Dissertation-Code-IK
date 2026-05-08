@@ -1,10 +1,7 @@
 # ============================================================
-# DISSERTATION ANALYSIS - FULL PIPELINE
 # Differential Impact of Credit Rating Agencies on Bond Spreads
 # ============================================================
 # Inputs : wrds-bond-data.csv (raw WRDS export)
-# Outputs: data_cleaned.csv, regression_dataset.csv,
-#          results_model{1..6}_controls.csv, summary tables
 # ============================================================
 
 # ---------- 0. PACKAGES ----------
