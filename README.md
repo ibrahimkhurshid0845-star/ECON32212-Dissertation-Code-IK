@@ -2,6 +2,7 @@
 # Differential Impact of Credit Rating Agencies on Bond Spreads
 # ============================================================
 # Inputs : wrds-bond-data.csv (raw WRDS export)
+# PLEASE RUN THIS FILE BLOCK BY BLOCK
 # ============================================================
 
 # ---------- 0. PACKAGES ----------
